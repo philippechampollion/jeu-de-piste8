@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Étape Finale - La Quête du Zen</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Quicksand', sans-serif;
+            background-color: #e0f2f1; /* Menthe très claire */
+            color: #004d40;
+            text-align: center;
+        }
+        .zen-card {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0, 77, 64, 0.1);
+            max-width: 450px;
+            width: 85%;
+        }
+        .icon { font-size: 60px; margin-bottom: 20px; }
+        h1 { font-weight: 300; letter-spacing: 1px; }
+        .mission-zen {
+            background: #f1f8f7;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border: 1px solid #b2dfdb;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        .warning {
+            color: #c62828;
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        button {
+            background-color: #4db6ac;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.4s;
+            box-shadow: 0 4px 15px rgba(77, 182, 172, 0.3);
+        }
+        button:hover { background-color: #00897b; transform: scale(1.05); }
+        
+        .indice-final {
+            display: none;
+            margin-top: 30px;
+            padding: 20px;
+            background: #e0f2f1;
+            border-radius: 20px;
+            border: 2px dashed #004d40;
+            animation: fadeIn 1.5s ease;
+        }
+        .big-o { font-size: 80px; font-weight: bold; display: block; color: #004d40; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+    <div class="zen-card">
+        <div class="icon">🧘‍♀️✨</div>
+        <h1>Ultime Maîtrise</h1>
+        
+        <p>Héloïse, pour ce dernier indice, le défi ne dépend que de ton calme...</p>
+
+        <div class="mission-zen">
+            🎯 <b>Mission :</b> Ne faire <b>AUCUN</b> doigt d'honneur à Philippe de toute la journée.<br><br>
+            <span class="warning">⚠️ La moindre rechute annule l'indice !</span>
+        </div>
+
+        <p>Si tu as réussi à rester une sainte aujourd'hui, tu peux cliquer ci-dessous.</p>
+
+        <button onclick="revealO()">Je suis un ange 😇</button>
+
+        <div id="result" class="indice-final">
+            🌿 <b>NAMASTÉ.</b><br>
+            Tu as prouvé ta grande sagesse.<br>
+            Ton dernier indice est la lettre :
+            <span class="big-o">O</span>
+            <i>Toutes les lettres sont désormais en ta possession.</i>
+        </div>
+    </div>
+
+    <script>
+        function revealO() {
+            document.getElementById('result').style.display = 'block';
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
